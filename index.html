@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>Device Shop Checkout | devChallenges.io</title>
+   
+  </head>
+
+  <body class="flex-col justify-center items-center min-h-screen bg-[url(resources/background-image@2x.png)] md:bg-[url(resources/background-image.png)] bg-size-[100%_250px] bg-position-[top_center] bg-no-repeat bg-fixed overflow-x-hidden">
+
+    <!-- root container -->
+    <div class="max-w-[90%] mx-auto mt-12 text-center overflow-x-hidden rounded-[15px] shadow-lg">
+
+      <!-- heading -->
+      <div class="flex gap-5 justify-center mb-9">
+        <h1 class="font-bold text-2xl capitalize self-center text-white">checkout </h1> <span class="bg-slate-800 uppercase text-white px-3 py-1 rounded-3xl font-semibold">3 items</span>
+      </div>
+
+      <!--main-container  -->
+      <div class="w-[100%] flex flex-col content-center lg:flex-row rounded-[15px]">
+
+        <!-- first section -->
+        <div class="bg-slate-300 flex flex-col p-7 w-[100%] max-lg:rounded-t-[15px] lg:rounded-tl-[15px] lg:rounded-bl-[15px] lg:w-[50%]">
+
+            <!--gadgets and prices container  -->
+          <div class="mb-6 flex flex-col gap-6 pb-6 border-b-slate-400 border-b-[1px]">
+
+            <!-- gadget and price -->
+            <div class="flex justify-between">
+
+                <!-- gadget image and name -->
+              <div class="flex gap-4">
+
+                <!--image -->
+                  <div class="bg-white h-29 w-26 flex justify-center items-center rounded-xl border border-slate-400">
+                  <img src="resources/Gold.png" alt="">
+                </div>
+
+                <!-- name -->
+                <div class="flex flex-col justify-between">
+                  <div class="text-left">
+                    <p class="font-bold text-[18px] text-slate-800"> iPhone 12 Pro</p>
+                    <p class="text-slate-600 text-[17px] capitalize font-semibold">golden</p>
+                  </div>
+                  <div class="text-left text-slate-600">
+                    <p>x 1</p>
+                  </div>
+                </div>
+              </div>
+                  <!-- price -->
+              <div class="flex flex-col justify-between">
+                <p class="font-bold text-[18px] text-slate-800 ">$999.00</p>
+                <img src="resources/close-icon.svg" class="self-end">
+              </div>
+            </div>
+
+              <!-- gadget and price -->
+            <div class="flex justify-between">
+
+              <!-- gadget image and name -->
+              <div class="flex gap-4">
+                <div class="bg-white h-29 w-26 flex justify-center items-center rounded-xl border border-slate-400">
+                  <img src="resources/iMac.png" alt="">
+                </div>
+                <div class="flex flex-col justify-between">
+                  <div class="text-left">
+                    <p class="font-bold text-[18px] text-slate-800">  Apple Watch</p>
+                    <p class="text-slate-600 text-[17px] capitalize font-semibold"> Blue</p>
+                  </div>
+                  <div class="text-left">
+                    <p class=" text-slate-600">x 1</p>
+                  </div>
+                </div>
+              </div>
+                  <!-- gadget price  -->
+              <div class="flex flex-col justify-between">
+                <p class="font-bold text-[18px] text-slate-800 ">$399.00</p>
+                <img src="resources/close-icon.svg" class="self-end">
+              </div>
+            </div>
+
+                <!--gadget and price-->
+            <div class="flex justify-between">
+
+              <!-- gadget image and name -->
+              <div class="flex gap-4">
+                <!-- image -->
+                <div class="bg-white h-29 w-26 flex justify-center items-center rounded-xl border border-slate-400">
+                  <img src="resources/Apple-watch.png" alt="">
+                </div>
+                <div class="flex flex-col justify-between">
+                  <div class="text-left">
+                    <p class="font-bold text-[18px] text-slate-800">iMac</p>
+                    <p class="text-slate-600 text-[17px] capitalize font-semibold"> Green</p>
+                  </div>
+                  <div class="text-left">
+                    <p class=" text-slate-600">x 1</p>
+                  </div>
+                </div>
+              </div>
+
+                <!-- price -->
+              <div class="flex flex-col justify-between">
+                <p class="font-bold text-[18px] text-slate-800 ">$1199.00</p>
+                 <img src="resources/close-icon.svg" class="self-end">
+              </div>
+            </div>
+          </div>
+                <!-- coupon inbox and button -->
+          <div class="gap-2 w-full flex">
+                <input type="text" class="w-[75%] max-lg:w-[60%] bg-white px-3 py-4 rounded-md placeholder:text-slate-800 capitalize outline-0 font-medium" placeholder="enter coupon code">
+            <button class="text-white bg-black rounded-md capitalize  px-2 py-4 w-[25%] max-lg:w-[40%] hover:bg-slate-400 hover:text-black transition-all duration-300 font-medium">apply coupon</button>
+          </div>
+                <!-- total calculation of products price -->
+          <div class="flex flex-col mt-[15px] gap-2">
+
+                  <!-- sub-total -->
+            <div class="flex justify-between">
+              <span class="font-semibold text-slate-600"> Sub total</span>
+              <span class="font-semibold text-slate-600">$2597.00</span>
+            </div>
+                  <!-- tax -->
+            <div class="flex justify-between">
+              <span class="font-semibold text-slate-600"> Tax</span>
+              <span class="font-semibold text-slate-600">$623.28</span>
+            </div>
+                  <!-- total -->
+            <div class="flex justify-between">
+              <span class="font-semibold text-slate-800"> Total</span>
+              <span class="font-semibold text-slate-800">$3220.28</span>
+            </div>
+          </div>
+        </div>
+                  <!-- second section container -->
+        <div class="w-[100%] flex flex-col capitalize p-7 bg-white text-left lg:w-[50%] rounded-b-[15px] lg:rounded-tr-[15px] lg:rounded-br-[15px]">
+          <h1 class="font-bold text-[20px] mb-7">contact information</h1>
+
+          <!-- form -->
+          <form action="" class="flex flex-col space-y-8">
+
+            <!-- name-input -->
+            <div class="flex flex-col space-y-2.5">
+              <label for="name" class="font-semibold text-[17px] text-slate-700">first & last name</label>
+              <input type="text" placeholder="enter first & last name" id="name" class="w-full p-4  border border-slate-400 rounded-lg bg-slate-100 placeholder:text-[19px] capitalize font-medium">
+            </div>
+
+            <!-- email-input -->
+            <div class="flex flex-col space-y-2.5">
+              <label for="name" class="font-semibold text-[17px] text-slate-700">email address</label>
+              <input type="text" placeholder="enter email address" id="name" class="w-full p-4  border border-slate-400 rounded-lg bg-slate-100 placeholder:text-[19px] capitalize font-medium">
+            </div>
+
+            <div class="flex gap-5">
+
+              <!-- country selection -->
+              <div class="flex flex-col space-y-2.5 relative w-[50%]">
+                <label for="" class="font-semibold text-[17px] text-slate-700">country</label>
+                <select name="" id="" class="appearance-none w-[100%] p-4 border border-slate-400  bg-slate-100 rounded-lg text-[18px] font-medium capitalize text-slate-800">
+                  <option value="">finland</option>
+                  <option value="">nigeria</option>
+                  <option value="">ghana</option>
+                  <option value="">france</option>
+                  <option value="">belgium</option>
+                  <option value="">south africa</option>
+                </select>
+                <img src="resources/Expand_down.svg" alt="arrow-down" class="absolute top-1/2 right-3">
+              </div>
+                <!-- postal-input -->
+              <div class="flex flex-col space-y-2.5 w-[50%]">
+                <label for="postal" class="font-semibold text-[17px] text-slate-700">postal code</label>
+                <input type="text" id="postal" placeholder="enter postal code" class="w-[50] p-4  border border-slate-400 rounded-lg bg-slate-100 placeholder:text-[19px] capitalize font-medium">
+              </div>
+            </div>
+                <!-- submit-button -->
+            <button class="w-full p-4 rounded-lg bg-black text-[19px] capitalize font-medium text-white hover:bg-slate-400 hover:text-black transition-all duration-300" >Continue</button>
+          </form>
+        </div>
+      </div>
+    </div>
+      
+  
+    <!--     
+    Checkout
+    
+    3 items
+    
+   
+    
+    Golden
+    
+    
+    
+    x 1
+    
+   
+    
+   
+    
+      
+      
+    
+    
+    
+   
+    
+    
+    
+    Enter coupon code
+    
+    Apply Coupon
+    
+   
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    Contact Information
+    
+    First & Last name
+    
+    Enter first & last name
+    
+    Email Address
+    
+    Enter email address
+    
+    Country
+    
+    Finland
+    
+    Postal Code
+    
+    00270
+    
+    Continue
+     -->
+     <script type="module" src="/src/main.js"></script>
+
+    <div class="text-center">
+      Coded by <a href="#">anthony divine</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div>
+  </body>
+</html>
